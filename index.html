@@ -7,17 +7,34 @@
 		<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 	</head>
 	<body class="flex items-center justify-center h-screen bg-slate-600">
-		<div class="bg-blue-900 w-80 h-100 flex items-center rounded-lg flex-col bg-gradient-to-l from-blue-800 to-blue-700 shadow-lg shadow-slate-500">
-			<div class="w-full justify-center flex">
+		<div
+			class="w-80 h-125 flex overflow-hidden items-center transition-transform hover:scale-102 rounded-lg flex-col bg-gradient-to-l from-blue-700 to-cyan-600 shadow-lg shadow-slate-500">
+			<div class="w-full justify-center flex h-50 relative">
 				<img
-					class="size-48 transition-transform hover:scale-105"
+					class="size-48"
 					src="https://static.vecteezy.com/system/resources/thumbnails/046/843/310/small_2x/latest-modern-smartphone-mockup-with-blank-transparent-screen-realistic-style-mobile-phone-mock-up-of-front-view-with-cellular-icon-date-and-notch-top-bar-png.png" />
+				<img
+					class="absolute size-24 opacity-50 -bottom-10 -right-7"
+					src="https://images.seeklogo.com/logo-png/15/2/apple-logo-png_seeklogo-158010.png" />
 			</div>
 			<div class="rounded-b-lg p-5 h-full border-t-3 bg-gradient-to-bl from-slate-200 via-slate-300 to-slate-400">
+				<h3 class="font-bold">IPHONE 16 PRO MAX</h3>
 				<p>
-					Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi rem quis nam eaque dicta ducimus nemo eveniet, veritatis at quisquam
-					voluptate, a iure. Dolor ut quisquam esse asperiores quibusdam nulla!
+					El iPhone 16 Pro Max combina un diseño elegante con tecnología de vanguardia, pantalla Super Retina XDR, procesador ultra rápido y sistema
+					de cámaras profesionales para una experiencia móvil premium.
 				</p>
+				<div class="flex justify-between mt-4">
+					<span class="text-sm text-gray-500">Apple Inc.</span>
+					<span class="text-sm text-gray-500">2023</span>
+				</div>
+				<div class="flex justify-between mt-4 items-center">
+					<p class="text-sm text-gray-500 mt-2">Precio: $1,199</p>
+					<button
+						type="button"
+						class="border p-2 rounded-full cursor-pointer transition-transform hover:scale-105 hover:bg-slate-900 hover:text-white">
+						añadir al carrito
+					</button>
+				</div>
 			</div>
 		</div>
 	</body>
